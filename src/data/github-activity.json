@@ -1,56 +1,9 @@
 {
-  "generatedAt": "2026-11-28T08:54:27.055Z",
+  "generatedAt": "2026-11-29T08:45:18.434Z",
   "username": "PhilDL",
   "contributionCalendar": {
-    "totalContributions": 9472,
+    "totalContributions": 9486,
     "weeks": [
-      {
-        "firstDay": "2025-11-23",
-        "days": [
-          {
-            "date": "2025-11-23",
-            "contributionCount": 6,
-            "color": "#9be9a8",
-            "weekday": 0
-          },
-          {
-            "date": "2025-11-24",
-            "contributionCount": 6,
-            "color": "#9be9a8",
-            "weekday": 1
-          },
-          {
-            "date": "2025-11-25",
-            "contributionCount": 5,
-            "color": "#9be9a8",
-            "weekday": 2
-          },
-          {
-            "date": "2025-11-26",
-            "contributionCount": 5,
-            "color": "#9be9a8",
-            "weekday": 3
-          },
-          {
-            "date": "2025-11-27",
-            "contributionCount": 0,
-            "color": "#ebedf0",
-            "weekday": 4
-          },
-          {
-            "date": "2025-11-28",
-            "contributionCount": 3,
-            "color": "#9be9a8",
-            "weekday": 5
-          },
-          {
-            "date": "2025-11-29",
-            "contributionCount": 3,
-            "color": "#9be9a8",
-            "weekday": 6
-          }
-        ]
-      },
       {
         "firstDay": "2025-11-30",
         "days": [
@@ -2489,8 +2442,55 @@
           },
           {
             "date": "2026-11-28",
-            "contributionCount": 4,
-            "color": "#9be9a8",
+            "contributionCount": 46,
+            "color": "#40c463",
+            "weekday": 6
+          }
+        ]
+      },
+      {
+        "firstDay": "2026-11-29",
+        "days": [
+          {
+            "date": "2026-11-29",
+            "contributionCount": 0,
+            "color": "#ebedf0",
+            "weekday": 0
+          },
+          {
+            "date": "2026-11-30",
+            "contributionCount": 0,
+            "color": "#ebedf0",
+            "weekday": 1
+          },
+          {
+            "date": "2026-12-01",
+            "contributionCount": 0,
+            "color": "#ebedf0",
+            "weekday": 2
+          },
+          {
+            "date": "2026-12-02",
+            "contributionCount": 0,
+            "color": "#ebedf0",
+            "weekday": 3
+          },
+          {
+            "date": "2026-12-03",
+            "contributionCount": 0,
+            "color": "#ebedf0",
+            "weekday": 4
+          },
+          {
+            "date": "2026-12-04",
+            "contributionCount": 0,
+            "color": "#ebedf0",
+            "weekday": 5
+          },
+          {
+            "date": "2026-12-05",
+            "contributionCount": 0,
+            "color": "#ebedf0",
             "weekday": 6
           }
         ]
@@ -2504,7 +2504,7 @@
       "url": "https://github.com/basaltbytes/usine",
       "description": "Run coding agents on your GitHub issues and pull requests, on your own machines. Alpha.",
       "isPrivate": false,
-      "lastPushedAt": "2026-11-28T07:04:40Z"
+      "lastPushedAt": "2026-11-29T07:24:33Z"
     },
     {
       "name": "rondyr",
@@ -2512,7 +2512,7 @@
       "url": "https://github.com/basaltbytes/rondyr",
       "description": "Open-source, self-hosted form backend with classifier-model spam filtering (Jev & OpenAI Decisions). One-click deploy to Cloudflare.",
       "isPrivate": false,
-      "lastPushedAt": "2026-11-27T04:02:17Z"
+      "lastPushedAt": "2026-11-28T16:27:05Z"
     },
     {
       "name": "balade-cloud",
