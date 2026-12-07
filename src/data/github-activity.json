@@ -1,8 +1,8 @@
 {
-  "generatedAt": "2026-12-06T08:51:19.417Z",
+  "generatedAt": "2026-12-07T09:49:21.000Z",
   "username": "PhilDL",
   "contributionCalendar": {
-    "totalContributions": 9657,
+    "totalContributions": 9706,
     "weeks": [
       {
         "firstDay": "2025-12-07",
@@ -2453,14 +2453,14 @@
         "days": [
           {
             "date": "2026-12-06",
-            "contributionCount": 9,
-            "color": "#9be9a8",
+            "contributionCount": 38,
+            "color": "#40c463",
             "weekday": 0
           },
           {
             "date": "2026-12-07",
-            "contributionCount": 0,
-            "color": "#ebedf0",
+            "contributionCount": 20,
+            "color": "#9be9a8",
             "weekday": 1
           },
           {
@@ -2499,12 +2499,20 @@
   },
   "recentRepositories": [
     {
+      "name": "mini-factory",
+      "nameWithOwner": "basaltbytes/mini-factory",
+      "url": "https://github.com/basaltbytes/mini-factory",
+      "description": "A small watcher that runs usine loops on GitHub issues and pull requests. Teaching material.",
+      "isPrivate": false,
+      "lastPushedAt": "2026-12-07T08:17:52Z"
+    },
+    {
       "name": "usine",
       "nameWithOwner": "basaltbytes/usine",
       "url": "https://github.com/basaltbytes/usine",
       "description": "Run coding agents on your GitHub issues and pull requests, on your own machines. Alpha.",
       "isPrivate": false,
-      "lastPushedAt": "2026-12-06T08:04:33Z"
+      "lastPushedAt": "2026-12-07T07:36:15Z"
     },
     {
       "name": "balade",
@@ -2512,15 +2520,7 @@
       "url": "https://github.com/basaltbytes/balade",
       "description": "Human-readable walkthroughs for agent-scale pull requests.",
       "isPrivate": false,
-      "lastPushedAt": "2026-12-05T19:02:21Z"
-    },
-    {
-      "name": "rondyr",
-      "nameWithOwner": "basaltbytes/rondyr",
-      "url": "https://github.com/basaltbytes/rondyr",
-      "description": "Open-source, self-hosted form backend with classifier-model spam filtering (Jev & OpenAI Decisions). One-click deploy to Cloudflare.",
-      "isPrivate": false,
-      "lastPushedAt": "2026-12-05T16:51:05Z"
+      "lastPushedAt": "2026-12-06T14:06:06Z"
     }
   ]
 }
